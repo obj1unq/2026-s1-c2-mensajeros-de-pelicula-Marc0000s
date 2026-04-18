@@ -1,0 +1,29 @@
+import mensajeros.* 
+
+describe "Test mensajeros de pelicula" {
+  test "Test 1 neo" {
+    paquete.estaPago(false)
+
+    assert.notThat(paquete.puedePasar(matrix, neo))
+  }
+  test "Test 2 jean" {
+    paquete.estaPago(true)
+    assert.that(paquete.puedePasar(matrix, jeanGray))
+  }
+
+}
+describe "Tests Sara" {
+    method initialize() {
+      paquete.estaPago(false)
+      saraConnor.peso(70)
+    }
+  test "Test sara camion" {
+    saraConnor.vehiculo(camion)
+    camion.cantAcoples(1)
+    assert.notThat(paquete.puedePasar(puenteBrooklyn, saraConnor))
+  }
+  test "Test sara moto" {
+    saraConnor.vehiculo(moto)
+    assert.that(paquete.puedePasar(puenteBrooklyn, saraConnor))
+  }
+}

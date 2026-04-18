@@ -10,7 +10,7 @@
 La empresa utiliza un sistema desarrollado en objetos para identificar que persona llevará ese paquete. De todos los requerimientos que tiene el sistema, en este ejercicio sólo se pide resolver el siguiente: **Determinar si ese _paquete_ puede ser entregado por una _persona_ en un determinado _destino_**, teniendo en cuenta las siguientes reglas.
 
 ### Reglas
-  - Para que el paquete pueda ser entregado debe estar pago. En el ejemplo mencionado está pago, pero no siempre es así. Puede variar. 
+  - Para que el paquete pueda ser entregado debe estar pago. En el ejemplo mencionado está pago, pero no README.mdsiempre es así. Puede variar. 
   - Cada destino le pone restricciones a las personas que quieren llegar a él. Existen dos destinos posibles:
     1. *Puente de Brooklyn*: deja pasar a todo lo que pese hasta una tonelada (1000 kilos).
     2. *La Matrix*: deja entrar a quien pueda hacer una llamada.
